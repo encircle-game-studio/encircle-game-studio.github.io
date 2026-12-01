@@ -6,3 +6,8 @@
 
 ## Data
 - [games.json](https://encircle-game-studio.github.io/games.json): every game with its page and store links.
+
+## Guides
+- [Spelling Games for 6 Year Olds: CVC Words and Phonics](https://encircle-game-studio.github.io/letterleaves/spelling-games-for-6-year-olds.html): A spelling and phonics game for children aged 5 to 7: three-letter CVC words, sh, ch and th, and blends, with pictures and a spoken voice. Plays offline.
+- [KS2 Spelling App: Years 3 to 6 Statutory Word Lists](https://encircle-game-studio.github.io/letterleaves/ks2-spelling.html): Spelling games for ages 7 to 11 built on the KS2 statutory spelling lists for England, Years 3 to 6: every list entry is practised. No ads.
+- [Indian English Phonics and Spelling App for Kids](https://encircle-game-studio.github.io/letterleaves/indian-english-phonics.html): An English phonics, spelling and speaking app for kids aged 5 to 11 where parents can choose Indian English spelling and voice. No ads, plays offline.
