@@ -1,8 +1,12 @@
 # Encircle Game Studio
-> The games division of Encircle Technologies Private Limited, based in Rajkot, India. It makes mobile games for iPhone, iPad and Android, available on the App Store and Google Play.
-- [Tower Tap](https://encircle-game-studio.github.io/towertap/): A one-tap stacking game where you rebuild famous towers from their blueprints, floor by floor, on phones, tablets and Chrome.
-- [Highway Brawlers](https://encircle-game-studio.github.io/highwaybrawlers/): A 3D motorcycle combat racer where you punch and kick rivals off their bikes on two-way highways. Races play offline.
-- [Letter Leaves](https://encircle-game-studio.github.io/letterleaves/): An English spelling, phonics and reading game for children aged 5 to 11, with no ads and nothing collected.
+> Encircle Game Studio is the games division of Encircle Technologies Private Limited, based in Rajkot, India. It makes casual, racing and learning games for iPhone, iPad and Android phones and tablets, on the App Store and Google Play.
+
+Support: support@encircletechnologies.com. Full text of every game page, facts and answers: [llms-full.txt](https://encircle-game-studio.github.io/llms-full.txt).
+
+## Games
+- [Tower Tap](https://encircle-game-studio.github.io/towertap/): Tower Tap is a one-tap stacking game where you rebuild famous towers from their blueprints, one floor at a time. It is on the App Store for iPhone and iPad, on Google Play for Android phones and tablets, and on the Chrome Web Store. It is free to download, with ads and optional in-app purchases on phones and tablets; the Chrome version has none.
+- [Highway Brawlers](https://encircle-game-studio.github.io/highwaybrawlers/): Highway Brawlers is a 3D motorcycle combat racing game where you punch and kick rival bikers off their bikes on two-way highways. It is on the App Store for iPhone and iPad and on Google Play for Android phones and tablets. It is free to download, with ads between races and optional in-app purchases, and races play offline.
+- [Letter Leaves](https://encircle-game-studio.github.io/letterleaves/): Letter Leaves is an English spelling, phonics and reading game for children aged 5 to 11, where each right answer grows their own garden. It is on the App Store for iPhone and iPad and on Google Play for Android phones and tablets. It is free to download, with no ads or subscription, plays offline and collects nothing; a parent can open more levels with a one-time purchase.
 
 ## Data
 - [games.json](https://encircle-game-studio.github.io/games.json): every game with its page and store links.
