@@ -94,6 +94,9 @@ Highway Brawlers is both a racing game and a fighting game. You race motorcycles
 ### How does the fighting work?
 Punches hit close and kicks reach further. Time a punch as a rival swings and their weapon is yours, from a chain to a stun baton. Riders you hit hold a grudge into the next race.
 
+### Google Play says "Something went wrong" when I buy. What should I do?
+No money was taken. Close the game, update Google Play, then try again. If it still fails, email support@encircletechnologies.com.
+
 ## Letter Leaves
 
 Page: https://encircle-game-studio.github.io/letterleaves/
