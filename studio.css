@@ -173,6 +173,9 @@ h1.logo img { width: min(100%, 460px); height: auto; }
 .game-hero .icon { width: 80px; height: 80px; border-radius: 22.5%; display: block; margin: 0 0 24px; box-shadow: var(--lift); }
 .game-hero h1 { font-size: clamp(2.5rem, 5vw, 3.75rem); }
 .game-hero h1.wordmark img { display: block; width: min(100%, 440px); height: auto; } /* the game's own logo in place of the typed name */
+.lockup { display: flex; align-items: center; gap: clamp(14px, 2.4vw, 24px); margin: 0 0 8px; } /* icon and logo always on one row, never wrapped */
+.lockup .icon { flex: none; margin: 0; width: clamp(56px, 8vw, 80px); height: auto; }
+.lockup h1 { flex: 1; min-width: 0; }
 .tagline { color: var(--accent); font-size: clamp(1.25rem, 1.9vw, 1.5rem); line-height: 1.25; letter-spacing: -.018em; font-weight: 620; margin: 14px 0 16px; }
 .screens { display: flex; justify-content: center; gap: 16px; text-decoration: none; border-radius: var(--r3); }
 .screens img { display: block; height: auto; width: calc(50% - 8px); max-width: 270px; border-radius: 22px; box-shadow: var(--lift); }
