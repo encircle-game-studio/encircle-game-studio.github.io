@@ -7,7 +7,7 @@
    - motion: ease-out, under 300 ms, press feedback on everything pressable, hover only on real pointers, one hero entrance. */
 :root {
   --bg: #fafaf8; --surface: #ffffff; --sunk: #f2f1ee;
-  --ink: #16171a; --ink-2: #4b4f57; --muted: #6b6f77;
+  --ink: #16171a; --ink-2: #4b4f57; --muted: #5f636b;
   --hair: rgba(17, 18, 22, .09); --ring: 0 0 0 1px rgba(17, 18, 22, .07);
   --lift: 0 0 0 1px rgba(17, 18, 22, .06), 0 1px 2px rgba(17, 18, 22, .04), 0 12px 32px -16px rgba(17, 18, 22, .18);
   --gold: #efaa00; --on-gold: #17130a; --accent: #8a5d00;
@@ -105,7 +105,7 @@ section[id], h2[id] { scroll-margin-top: 120px; }
 .stores { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 28px 0 8px; padding: 0; list-style: none; }
 .stores li { margin: 0; }
 .stores a { display: block; border-radius: var(--r1); }
-.stores img { display: block; height: auto; }
+.stores img { display: block; height: auto; max-width: none; flex: none; }
 .stores .b-apple { height: 50px; width: auto; }
 .stores .b-play { height: calc(50px / .672); width: auto; margin: calc(50px * -.244); }
 .stores.small { margin: 14px 0 6px; gap: 10px; }
@@ -243,4 +243,4 @@ th { background: var(--sunk); font-weight: 600; }
   .shelf img { width: 84px; height: 84px; }
 }
 .video { aspect-ratio: 16 / 9; max-width: 720px; }
-.video iframe { display: block; width: 100%; height: 100%; border: 0; border-radius: var(--r2); }
+.video iframe { display: block; width: 100%; height: 100%; border: 0; border-radius: var(--r2); background: #000; }
