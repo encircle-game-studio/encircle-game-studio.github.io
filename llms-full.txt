@@ -5,11 +5,29 @@ Support: support@encircletechnologies.com. Full text of every game page, facts a
 
 ## Studio
 
+### How we build games
+- Our own ideas, art and music in every game.
+- Game Center and Google Play Games built into every game that is not made for children: achievements, leaderboards and cloud save in your own account.
+- Festival looks by date, such as winter snow and lights and New Year fireworks, always cosmetic and easy to turn off.
+- Smooth on older phones: each game lowers its effects by itself when a phone struggles.
+- Ads only at a break, never during play, and rewarded ads are always your choice.
+- Purchases only through the App Store or Google Play, and prizes stay in the game.
+- Our kids game follows the kids rules in full: no ads, no tracking, nothing collected.
+
 ### What is Encircle Game Studio?
 Encircle Game Studio is the games division of Encircle Technologies Private Limited, based in Rajkot, India. It makes casual, racing and learning games for iPhone, iPad and Android phones and tablets. Its games are on the App Store and Google Play. For support, email support@encircletechnologies.com.
 
 ### Who makes these games?
 Encircle Technologies Private Limited makes these games. Its games division, Encircle Game Studio, makes mobile games for iPhone, iPad and Android.
+
+### Do your games work with Game Center and Google Play Games?
+Yes. Tower Tap has Game Center and Google Play Games, and Highway Brawlers has Game Center on iPhone and iPad, for leaderboards, achievements and cloud save in your own account. Letter Leaves, our kids game, leaves them out on purpose.
+
+### Do your games have festival events?
+Yes. Festival looks such as winter snow and lights and New Year fireworks appear by date inside our games. They are cosmetic and can be turned off in Settings, or by a grown-up in our kids game.
+
+### What happens if my phone is older or slower?
+Each game lowers its effects by itself when a phone struggles, so play stays smooth.
 
 ### Where is the studio based?
 Encircle Game Studio is based in Rajkot, India.
@@ -22,9 +40,9 @@ Email support@encircletechnologies.com. Each game's page also links to its priva
 Page: https://encircle-game-studio.github.io/towertap/
 
 ### What is Tower Tap?
-Tower Tap is a one-tap stacking game where you rebuild famous towers from their blueprints, one floor at a time. Levels are calm and take one or two minutes. Get it on the App Store, Google Play or the Chrome Web Store. It is free to download, with ads and optional in-app purchases on phones and tablets.
+Tower Tap is a one-tap stacking game where you rebuild famous towers from their blueprints, one floor at a time. Levels are calm and take one or two minutes. Get it on the App Store for iPhone, iPad and Apple TV, on Google Play, or on the Chrome Web Store. It is free to download, with ads and optional in-app purchases on phones and tablets.
 
-- Platforms: iPhone, iPad, Android phones and tablets, and Chrome on your computer
+- Platforms: iPhone, iPad, Apple TV, Android phones and tablets, and Chrome on your computer
 - Price: Free to download, with optional in-app purchases
 - Ads: Phone and tablet versions show ads; a one-time Remove Ads purchase removes full-screen ads. The Chrome version has no ads or purchases.
 - Store: https://apps.apple.com/app/id6822339744
@@ -39,18 +57,26 @@ Tower Tap is a one-tap stacking game where you rebuild famous towers from their 
 - Six cities, each with skylines: Every city has its own signature building beside your tower, rain, snow, fog or desert dust by season, and lights that come on at sunset.
 - Free Build to space: Stack as high as you can, past planes and the clouds to the edge of space, the Moon, Mars, Jupiter and Saturn.
 - Weekly Challenge: Every Monday a new tower appears, the same for every player, with upgrades and safety nets switched off.
+- Game Center and Play Games: Climb leaderboards for the week, Free Build height and total stars, earn awards, and keep your progress in your own iCloud or Google Play Games account.
+- Festive looks: Diwali lamps and lanterns, winter snow and lights, and New Year fireworks arrive by date, with free gifts doubled. Switch them off in Settings.
 
 ### What is Tower Tap and how do you play?
 Tower Tap is a one-tap stacking game. A crane swings each floor and you tap to drop it onto the blueprint of a famous tower. Any part that hangs off the outline is trimmed away.
 
 ### Where can I get Tower Tap?
-On the App Store for iPhone and iPad, and on Google Play for Android phones and tablets, as "Tower Tap: Stack Famous Towers". It also runs in Chrome.
+On the App Store for iPhone, iPad and Apple TV, and on Google Play for Android phones and tablets, as "Tower Tap: Stack Famous Towers". It also runs in Chrome.
 
 ### Is Tower Tap free? Does it have ads or in-app purchases?
 Yes, Tower Tap is free to download, and the phone and tablet versions show ads and offer optional in-app purchases. A one-time Remove Ads purchase removes full-screen ads, and rewarded ads stay optional. The Chrome version has no ads or purchases.
 
 ### What is the Tower Tap Weekly Challenge?
 The Weekly Challenge is a new tower every Monday, the same for every player. Upgrades and safety nets are switched off, so it is pure skill. Climb the weekly leaderboard to win Bronze, Silver, Gold and Diamond trophies.
+
+### Does Tower Tap work with Game Center and Google Play Games?
+Yes. Tower Tap has Game Center and Google Play Games leaderboards for the week, Free Build height and total stars, and your progress saves to your own iCloud or Google Play Games account. Leaderboards need a connection.
+
+### Does Tower Tap have festival events?
+Yes. Diwali, winter and New Year looks arrive by date, and free gifts are doubled during each one. They are cosmetic, and you can switch them off in Settings.
 
 ## Highway Brawlers
 
@@ -75,6 +101,8 @@ Highway Brawlers is a 3D motorcycle combat racing game where you punch and kick 
 - 25 highways, 5 regions: Coast, desert, forest, city and mountain pass, by day, dusk and night, in rain and snow.
 - Your garage: Earn cash at every finish, buy faster bikes, upgrade engine, tires, suspension and armor, and paint your bike, jacket and helmet.
 - Play your way: Touch controls or a game controller in races and every menu, a left-handed layout, and races that play offline.
+- Game Center and iCloud save: Leaderboards for your fastest time on every road, knockouts and winnings, plus 11 achievements, and your progress saves to your own iCloud on iPhone and iPad.
+- Fold it into a handheld: On a foldable phone, stand it half-open: the road on top, a control deck with stick, buttons and dials below. Open it like a book to race across both halves.
 
 ### Where can I play Highway Brawlers?
 On iPhone and iPad from the App Store, and on Android phones and tablets from Google Play.
@@ -96,6 +124,12 @@ Punches hit close and kicks reach further. Time a punch as a rival swings and th
 
 ### Google Play says "Something went wrong" when I buy. What should I do?
 No money was taken. Close the game, update Google Play, then try again. If it still fails, email support@encircletechnologies.com.
+
+### Does Highway Brawlers have Game Center?
+Yes. On iPhone and iPad, Highway Brawlers has Game Center leaderboards for your fastest time on every road, knockouts and winnings, plus 11 achievements, and it saves your progress to your own iCloud.
+
+### Does Highway Brawlers have a winter look?
+Yes. Winter lights and snow line the roads from 15 December to 2 January, and the daily gold pays double. Turn them off in Settings > Display > Festival looks.
 
 ## Letter Leaves
 
@@ -120,6 +154,8 @@ Letter Leaves is an English spelling, phonics and reading game for children aged
 - Not yet, never wrong: A wrong answer is a "not yet": a hint is spoken, the answer is taught, and the word comes back later, with no buzzers, no lives to lose and no timers for young children.
 - Six gardens, ages 5 to 11: Each of the six levels is a garden of its own, and a short start check places children aged 7 and up at the right level.
 - For parents: No ads, no accounts, no tracking and no chat, nothing is collected, it plays offline, and a parent PIN protects the settings, the Shop and every link.
+- Winter in the garden: From December to February the garden has snow, falling flakes and a slower winter tune. A grown-up can turn it off under Seasons.
+- Easy to read and hear: A reading font with school-style letters, OpenDyslexic, larger text, a slower voice and less movement, all set by a grown-up.
 
 ### What ages is Letter Leaves for?
 Letter Leaves is for children aged 5 to 11, across six levels. Younger children hear every instruction and get bigger buttons. A short start check places children aged 7 and up at the right level.
