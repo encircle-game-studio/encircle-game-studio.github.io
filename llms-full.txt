@@ -1,7 +1,7 @@
 # Encircle Game Studio
 > Encircle Game Studio is the games division of Encircle Technologies Private Limited, based in Rajkot, India. It makes casual, racing and learning games for iPhone, iPad and Android phones and tablets, on the App Store and Google Play.
 
-Support: support@encircletechnologies.com. Full text of every game page, facts and answers: [llms-full.txt](https://encircle-game-studio.github.io/llms-full.txt).
+Support: support@encircletechnologies.com. Full text of every game page, facts and answers: [llms-full.txt](https://encirclegamestudio.com/llms-full.txt).
 
 ## Studio
 
@@ -37,7 +37,7 @@ Email support@encircletechnologies.com. Each game's page also links to its priva
 
 ## Tower Tap
 
-Page: https://encircle-game-studio.github.io/towertap/
+Page: https://encirclegamestudio.com/towertap/
 
 ### What is Tower Tap?
 Tower Tap is a one-tap stacking game where you rebuild famous towers from their blueprints, one floor at a time. Levels are calm and take one or two minutes. Get it on the App Store for iPhone, iPad and Apple TV, on Google Play, or on the Chrome Web Store. It is free to download, with ads and optional in-app purchases on phones and tablets.
@@ -48,7 +48,7 @@ Tower Tap is a one-tap stacking game where you rebuild famous towers from their 
 - Store: https://apps.apple.com/app/id6822339744
 - Store: https://play.google.com/store/apps/details?id=com.encircletechnologies.towertap
 - Store: https://chromewebstore.google.com/detail/tower-tap-world-heights/kjomlaaifhoocjjjjbbimdclagolhoea
-- Privacy policy: https://encircle-game-studio.github.io/towertap/privacy.html
+- Privacy policy: https://encirclegamestudio.com/towertap/privacy.html
 
 ### Features
 - Rebuild famous towers: A crane swings every floor across the sky and you tap to drop it onto the faint blueprint of a famous structure; drift off the outline and the extra is trimmed away.
@@ -80,7 +80,7 @@ Yes. Diwali, winter and New Year looks arrive by date, and free gifts are double
 
 ## Highway Brawlers
 
-Page: https://encircle-game-studio.github.io/highwaybrawlers/
+Page: https://encirclegamestudio.com/highwaybrawlers/
 
 ### What is Highway Brawlers?
 Highway Brawlers is a 3D motorcycle combat racing game where you punch and kick rival bikers off their bikes on two-way highways. It is for players who like racing and fighting games. Play it on iPhone, iPad and Android phones and tablets. It is free to download, with ads between races and optional in-app purchases. Races play offline.
@@ -92,7 +92,7 @@ Highway Brawlers is a 3D motorcycle combat racing game where you punch and kick 
 - Controls: Touch, or a game controller in races and every menu
 - Store: https://apps.apple.com/app/id6826563490
 - Store: https://play.google.com/store/apps/details?id=com.encircletechnologies.highwaybrawlers
-- Privacy policy: https://encircle-game-studio.github.io/highwaybrawlers/privacy.html
+- Privacy policy: https://encirclegamestudio.com/highwaybrawlers/privacy.html
 
 ### Features
 - Rivals remember you: Hit a rider and they hold a grudge into the next race; spare one and they may ride with you, or pass you a tip before the start.
@@ -133,7 +133,7 @@ Yes. Winter lights and snow line the roads from 15 December to 2 January, and th
 
 ## Letter Leaves
 
-Page: https://encircle-game-studio.github.io/letterleaves/
+Page: https://encirclegamestudio.com/letterleaves/
 
 ### What is Letter Leaves?
 Letter Leaves is an English spelling, phonics and reading game for children aged 5 to 11. Each right answer grows their own garden. Play it on iPhone, iPad and Android. It is free to download, with no ads or subscription; a parent can open more levels with a one-time purchase. It plays offline.
@@ -145,7 +145,7 @@ Letter Leaves is an English spelling, phonics and reading game for children aged
 - Data collected: None. No accounts, ads, analytics or tracking.
 - Store: https://apps.apple.com/app/id6826751732
 - Store: https://play.google.com/store/apps/details?id=com.encircletechnologies.letterleaves
-- Privacy policy: https://encircle-game-studio.github.io/letterleaves/privacy.html
+- Privacy policy: https://encirclegamestudio.com/letterleaves/privacy.html
 
 ### Features
 - A garden that grows: Words become sprouts, sentences become flowers, and stories grow new branches on a letter tree with a leaf for every letter from A to Z.
@@ -179,7 +179,7 @@ Yes. Levels 3 to 6 practise every entry on the statutory spelling lists for Year
 Yes, Letter Leaves lets you choose US, UK, Indian, Australian, Canadian, Irish, New Zealand or South African English. Spelling, everyday words and the voice follow your choice.
 
 ### Guide: Spelling games for 6 year olds, from CVC words up
-https://encircle-game-studio.github.io/letterleaves/spelling-games-for-6-year-olds.html
+https://encirclegamestudio.com/letterleaves/spelling-games-for-6-year-olds.html
 A spelling and phonics game for children aged 5 to 7: three-letter CVC words, sh, ch and th, and blends, with pictures and a spoken voice. Plays offline.
 
 #### Which spelling words does Letter Leaves start with?
@@ -198,7 +198,7 @@ Yes. Letter Leaves plays offline and progress stays on the device.
 No. There are no ads, no accounts, no chat and no tracking, and nothing is collected.
 
 ### Guide: A KS2 spelling app built on the Years 3 to 6 word lists
-https://encircle-game-studio.github.io/letterleaves/ks2-spelling.html
+https://encirclegamestudio.com/letterleaves/ks2-spelling.html
 Spelling games for ages 7 to 11 built on the KS2 statutory spelling lists for England, Years 3 to 6: every list entry is practised. No ads.
 
 #### Does Letter Leaves cover the KS2 statutory spelling lists?
@@ -214,7 +214,7 @@ Yes. Choose UK English and the spelling and voice follow it. The other spelling 
 Yes, up to four children, each with their own progress. There are no accounts and nothing is collected.
 
 ### Guide: Phonics and spelling in Indian English
-https://encircle-game-studio.github.io/letterleaves/indian-english-phonics.html
+https://encirclegamestudio.com/letterleaves/indian-english-phonics.html
 An English phonics, spelling and speaking app for kids aged 5 to 11 where parents can choose Indian English spelling and voice. No ads, plays offline.
 
 #### Can I choose Indian English in Letter Leaves?
