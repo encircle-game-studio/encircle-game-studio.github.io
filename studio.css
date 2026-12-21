@@ -155,7 +155,7 @@ h1.logo img { width: min(100%, 460px); height: auto; }
 .art:focus-visible .peek { opacity: 1; }
 .art:focus-visible .peek img { transform: none; }
 .info { display: grid; grid-template-columns: 52px 1fr; gap: 16px; padding: 22px 22px 18px; flex: 1; }
-.info .icon { border-radius: 22.5%; display: block; box-shadow: var(--ring); }
+.info .icon { width: 52px; height: 52px; border-radius: 22.5%; display: block; box-shadow: var(--ring); }
 .info h3 { font-size: 1.375rem; letter-spacing: -.02em; font-weight: 680; margin: 2px 0 6px; }
 .info h3 a { color: var(--ink); text-decoration: none; }
 .info p { margin: 0 0 4px; color: var(--ink-2); font-size: .9688rem; line-height: 1.55; }
