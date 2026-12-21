@@ -59,6 +59,7 @@ Tower Tap is a one-tap stacking game where you rebuild famous towers from their 
 - Weekly Challenge: Every Monday a new tower appears, the same for every player, with upgrades and safety nets switched off.
 - Game Center and Play Games: Climb leaderboards for the week, Free Build height and total stars, earn awards, and keep your progress in your own iCloud or Google Play Games account.
 - Festive looks: Diwali lamps and lanterns, winter snow and lights, and New Year fireworks arrive by date, with free gifts doubled. Switch them off in Settings.
+- What Tower Tap is and how it uses Google sign-in: Tower Tap is a tower stacking game: you tap to drop each floor onto the blueprint of a famous tower. On Android it signs you in to Google Play Games, and you can play the whole game without signing in. It uses your Play Games player name, scores, achievements and one save file in your own Google account, only for leaderboards, achievements and cloud save, and nothing else. It never reads your email, contacts, photos or other files, it does not make or edit pictures with AI, and players cannot upload or share pictures or messages.
 
 ### What is Tower Tap and how do you play?
 Tower Tap is a one-tap stacking game. A crane swings each floor and you tap to drop it onto the blueprint of a famous tower. Any part that hangs off the outline is trimmed away.
@@ -77,6 +78,9 @@ Yes. Tower Tap has Game Center and Google Play Games leaderboards for the week, 
 
 ### Does Tower Tap have festival events?
 Yes. Diwali, winter and New Year looks arrive by date, and free gifts are doubled during each one. They are cosmetic, and you can switch them off in Settings.
+
+### Does Tower Tap use Google sign-in?
+Only on Android, where it signs you in to Google Play Games for leaderboards, achievements and a cloud save in your own Google account. Signing in is optional, Tower Tap never reads your email or files, and it does not use AI to make or edit pictures.
 
 ## Highway Brawlers
 
