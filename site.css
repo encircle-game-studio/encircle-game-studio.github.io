@@ -1,4 +1,4 @@
-/* Encircle Game Studio: one stylesheet for every page on encircle-game-studio.github.io.
+/* Encircle Game Studio: one stylesheet for every page on encirclegamestudio.com.
    Game pages live in their own repos and link this file as /site.css. */
 :root {
   --paper: #faf9f6; --ink: #16181d; --muted: #5b616b; --rule: #dedbd3; --panel: #f1efe9;
