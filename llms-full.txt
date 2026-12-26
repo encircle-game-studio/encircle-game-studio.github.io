@@ -235,3 +235,54 @@ The game is in English. The privacy policy and the Google Play page are also in 
 
 #### What ages is it for?
 Children aged 5 to 11, across six levels.
+
+## Loudlings
+
+Page: https://encirclegamestudio.com/loudlings/
+
+### What is Loudlings?
+Loudlings is a voice game where you move a funny job hero with your voice: talk to walk, shout to jump, and keep it down under low roofs. It has 12 heroes, 40 levels and an Endless run. Get it on the App Store for iPhone and iPad, and on Google Play for Android phones and tablets, as "Loudlings: Shout Game". It is free to download, with no ads and nothing to buy, and it plays offline.
+
+- Platforms: iPhone, iPad, Android phones and tablets
+- Price: Free to download, with no in-app purchases
+- Ads: None
+- Offline: Yes. No Wi-Fi needed.
+- Data collected: None. No accounts, ads, analytics or tracking. The game measures how loud you are on your device and never records or sends sound.
+- Controls: Your voice through the mic, or two touch buttons: Walk and Jump
+- Store: https://apps.apple.com/app/id6845344033
+- Store: https://play.google.com/store/apps/details?id=com.encircletechnologies.loudlings
+- Privacy policy: https://encirclegamestudio.com/loudlings/privacy.html
+
+### Features
+- Play with your voice: Talk softly and your hero walks, go quiet and they stop, and shout to jump: the bigger the shout, the bigger the jump.
+- Mind the low roofs: Under a low roof, keep it to a small shout, because a shout that is too loud bonks your hero on the head.
+- 12 funny job heroes: Chef, Auto Driver, Pop Diva, Gym Bro, Delivery Rider, Astronaut, Firefighter, Lifeguard, Gamer, Magician, Farmer and Doctor, with 3 ready from the start and coins to unlock the rest.
+- Worlds that hear you: Each hero has a world of their own that reacts to your voice: shout on the road and the street lamps glow brighter, shout on the stage and the lights swing.
+- 40 levels and an Endless run: Play 40 levels in four shifts, from First shift to Night shift, then see how far you get in the Endless run before you fall.
+- Goals, looks and a fall album: Every hero has 3 goals that earn coins, a Night look and a gold outfit, plus a silly fall of their own to find.
+- Quiet place? Play with touch: Play the whole game with two buttons, Walk and Jump, with no mic needed.
+- Your voice stays on your device: The game only measures how loud you are, on your device, and never records, stores or sends any sound.
+
+### Where can I get Loudlings?
+On the App Store for iPhone and iPad, and on Google Play for Android phones and tablets, as "Loudlings: Shout Game".
+
+### Is Loudlings free? Does it have ads or in-app purchases?
+Yes, Loudlings is free to download, with no ads, no in-app purchases and no account. You unlock heroes with coins you earn by playing.
+
+### Can I play Loudlings offline?
+Yes, Loudlings plays offline, with no Wi-Fi needed. Everything it needs is inside the app.
+
+### The hero does not move when I talk.
+Check that Loudlings may use the microphone in your phone's settings. Then play in a quiet place and do the voice check again.
+
+### Can I play without my voice?
+Yes. Pick "Play with touch". The whole game works by touch.
+
+### Does the game record me?
+No. It measures how loud you are, live, on your phone. No sound is recorded, stored, sent or logged. Only a few loudness numbers from the voice check stay on your phone, so you can skip it next time.
+
+### How do I delete my data?
+In the game, open Settings and tap "Delete my data". Or delete the game from your phone. We never receive your data, so we hold no copy. If you back up your iPhone to iCloud or a computer, Apple may keep a copy in your own backup until that backup is replaced.
+
+### What if the game hears me too much or too little?
+A quick voice check learns your room and your voice before you play. While you play, a ring shows how loud you are; tap it and pick a step from Less to More.

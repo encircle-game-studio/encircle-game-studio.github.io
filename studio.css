@@ -20,6 +20,7 @@
 .g-towertap { --accent: #0b5f8f; }
 .g-highwaybrawlers { --accent: #a8430f; }
 .g-letterleaves { --accent: #1f6d32; }
+.g-loudlings { --accent: #5b2a86; }  /* the purple of the old Loudlings pages (#2A1E3B), lighter for contrast */
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #121316; --surface: #1a1b1f; --sunk: #16171a;
@@ -31,6 +32,7 @@
   .g-towertap { --accent: #7cc3ee; }
   .g-highwaybrawlers { --accent: #f29a6a; }
   .g-letterleaves { --accent: #8fd69d; }
+  .g-loudlings { --accent: #c9a7ff; }
 }
 
 /* type: one family; size, weight, leading and tracking move together */
@@ -144,7 +146,7 @@ main > section + section { box-shadow: 0 -1px 0 var(--hair); }
 h1.logo { line-height: 0; margin: 0 0 28px; }
 h1.logo img { width: min(100%, 460px); height: auto; }
 .line { font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.2; letter-spacing: -.02em; font-weight: 620; color: var(--ink); margin: 0 0 14px; }
-.shelf { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 28px 16px; justify-self: end; width: min(100%, 440px); }
+.shelf { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 28px 16px; justify-self: end; width: min(100%, 440px); }  /* 2 per row: four games make a 2 by 2 block, 27 Dec 2026 */
 .shelf li { margin: 0; }
 .shelf a { display: flex; flex-direction: column; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-size: .9375rem; font-weight: 550; letter-spacing: -.01em; text-align: center; line-height: 1.25; }
 .shelf img { width: 104px; height: 104px; border-radius: 22.5%; box-shadow: var(--lift); transition: transform 200ms var(--ease-out); }
