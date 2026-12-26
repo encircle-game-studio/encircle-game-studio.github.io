@@ -29,5 +29,15 @@
   "publisher": "Encircle Technologies Private Limited",
   "app_store": "https://apps.apple.com/app/id6826751732",
   "google_play": "https://play.google.com/store/apps/details?id=com.encircletechnologies.letterleaves"
+ },
+ {
+  "slug": "loudlings",
+  "name": "Loudlings",
+  "listed": true,
+  "page": "https://encirclegamestudio.com/loudlings/",
+  "description": "A voice game: talk and your hero walks, shout and they jump. 12 funny job heroes, 40 levels and an Endless run. No ads, plays offline, records nothing.",
+  "publisher": "Encircle Technologies Private Limited",
+  "app_store": "https://apps.apple.com/app/id6845344033",
+  "google_play": "https://play.google.com/store/apps/details?id=com.encircletechnologies.loudlings"
  }
 ]
