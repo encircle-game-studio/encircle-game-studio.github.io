@@ -39,5 +39,14 @@
   "publisher": "Encircle Technologies Private Limited",
   "app_store": "https://apps.apple.com/app/id6845344033",
   "google_play": "https://play.google.com/store/apps/details?id=com.encircletechnologies.loudlings"
+ },
+ {
+  "slug": "leakstreet",
+  "name": "Leak Street",
+  "listed": true,
+  "page": "https://encirclegamestudio.com/leakstreet/",
+  "description": "A pipe puzzle for iPhone with no timer. Join the valve to the drain, make the route long and keep the tenants dry. 60 levels, no ads, plays offline.",
+  "publisher": "Encircle Technologies Private Limited",
+  "app_store": "https://apps.apple.com/app/id6851833153"
  }
 ]
