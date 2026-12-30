@@ -292,15 +292,16 @@ A quick voice check learns your room and your voice before you play. While you p
 Page: https://encirclegamestudio.com/leakstreet/
 
 ### What is Leak Street?
-Leak Street is a pipe puzzle game with no timer. You drop pipes from a queue to join a valve on the roof to the drain below, through a building with a tenant in every room. The water starts by itself when the pipe is joined and long enough. It has 60 levels in three buildings and a daily level. Get it on the App Store for iPhone, as "Leak Street: Plumbing Game". It is free to download, with no ads and nothing to buy, and it plays offline.
+Leak Street is a pipe puzzle game with no timer. You drop pipes from a queue to join a valve on the roof to the drain below, through a building with a tenant in every room. The water starts by itself when the pipe is joined and long enough. It has 60 levels in three buildings and a daily level. Get it on the App Store for iPhone, and on Google Play for Android phones, as "Leak Street: Plumbing Game". It is free to download, with no ads and nothing to buy, and it plays offline.
 
-- Platforms: iPhone with iOS 17 or later
+- Platforms: iPhone with iOS 17 or later, Android phones with Android 10 or later
 - Price: Free to download, with no in-app purchases
 - Ads: None
 - Offline: Yes. No Wi-Fi needed.
-- Data collected: None. No account, ads, statistics or tracking. Your progress is saved on your phone. Where the law asks for it, the game asks the App Store for your age group, uses the answer once and does not keep it.
+- Data collected: None. No account, ads, statistics or tracking. Your progress is saved on your phone. On iPhone, where the law asks for it, the game asks the App Store for your age group. On Android, it asks Google Play. The game uses the answer once and does not keep it.
 - Controls: One finger: tap a tile to drop the next pipe. No rotating.
 - Store: https://apps.apple.com/app/id6851833153
+- Store: https://play.google.com/store/apps/details?id=com.encircletechnologies.leakstreet
 - Privacy policy: https://encirclegamestudio.com/leakstreet/privacy.html
 
 ### Features
@@ -314,7 +315,7 @@ Leak Street is a pipe puzzle game with no timer. You drop pipes from a queue to 
 - Make it yours: Earn coins by playing and from a daily gift, then spend them on copper, brass and candy pipes, valve wheels, a gold drain and a bigger toolbox.
 
 ### Where can I get Leak Street?
-On the App Store for iPhone, as "Leak Street: Plumbing Game". It needs iOS 17 or later.
+On the App Store for iPhone, and on Google Play for Android phones, as "Leak Street: Plumbing Game". It needs iOS 17 or later, or Android 10 or later.
 
 ### Is Leak Street free? Does it have ads or in-app purchases?
 Yes, Leak Street is free to download, with no ads, no in-app purchases and no account. Coins come from playing and the daily gift, and are never sold.
@@ -334,5 +335,5 @@ Win level 12. The daily level changes every day and is the same for everyone.
 ### How do I delete my game data?
 In the game: Settings, then "Delete my game data". We hold no copy. Removing the app also removes it from your phone. If your phone's own backup is on, putting the app back may bring it back.
 
-### Why might the App Store ask about my age group?
-In some places the law makes the App Store tell games a player's age group. There, the game asks the store when you first open it, and then at most once a year. If it gets no answer, it asks again the next time you open it. It uses the answer once and does not keep it. Only a careful setting for young players and the date it asked stay on your phone. We never see any of this.
+### Why might the App Store or Google Play ask about my age group?
+In some places the law makes the App Store and Google Play tell games a player's age group. There, the game asks the store when you first open it, and then at most once a year. If it gets no answer, it asks again the next time you open it. On Android, the game asks Google Play in every country, and gets an answer only where the law asks for it or if you or your parent chose to share it. It uses the answer once and does not keep it. Only a careful setting for young players and the date it asked stay on your phone. We never see any of this.
