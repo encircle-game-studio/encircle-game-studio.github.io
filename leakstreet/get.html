@@ -17,16 +17,17 @@
 <main id="main" class="wrap">
 <img src="icon.png" width="112" height="112" alt="Leak Street icon">
 <h1>Leak Street: Plumbing Game</h1>
-<p>A pipe puzzle with no timer. Join the valve to the drain and make the route long. For iPhone.</p>
+<p>A pipe puzzle with no timer. Join the valve to the drain and make the route long. For iPhone and Android.</p>
 <a class="b" id="ios" href="https://apps.apple.com/app/id6851833153">Download on the App Store</a>
-<p><small id="msg">On an iPhone the App Store opens by itself.</small></p>
+<a class="b g" id="android" href="https://play.google.com/store/apps/details?id=com.encircletechnologies.leakstreet">Get it on Google Play</a>
+<p><small id="msg">Opening your store... If nothing happens, tap your store above.</small></p>
 <p><small><a href="./">About the game</a> · <a href="privacy">Privacy</a></small></p>
 <script>
-// Send iPhones straight to the App Store; everyone else sees the button. No tracking, no cookies.
+// Send phones straight to their store; everyone else sees both buttons. No tracking, no cookies.
 (function () {
   var ua = navigator.userAgent || '', ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-  var to = ios ? document.getElementById('ios').href : null;
-  if (to) location.replace(to);
+  var to = ios ? document.getElementById('ios').href : /Android/.test(ua) ? document.getElementById('android').href : null;
+  if (to && to.indexOf('APP_STORE_ID') < 0) location.replace(to);
 })();
 </script>
 </main>
